@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>GitHub Dashboard</h1>
+        <p>Search any GitHub Profile</p>
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="username" placeholder="Enter GitHub Username">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- User Profile -->
+    <div id="container">
+        <div class="profile">
+            <div class="left">
+                <img id="avatar" src="https://placehold.co/180x180" alt="Avatar">
+            </div>
+
+            <div class="right">
+                <h2 id="name">GitHub User</h2>
+                <p id="user">@username</p>
+
+                <div class="info">
+                    <span id="location">📍 Location</span>
+                    <span id="company">🏢 Company</span>
+                </div>
+
+                <p id="bio">
+                    Search a GitHub username to view profile details.
+                </p>
+            </div>
+        </div>
+
+        <!-- Stats -->
+
+        <div class="stats">
+            <div class="card">
+                <h3>Repositories</h3>
+                <a id="repo" href="#" target="_blank">0</a>
+            </div>
+
+            <div class="card">
+                <h3>Followers</h3>
+                <p id="followersBtn">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Following</h3>
+                <p id="followingBtn">0</p>
+            </div>
+        </div>
+
+        <!-- Links -->
+
+        <div class="links">
+            <a id="github" href="#" target="_blank">
+                🌐 GitHub
+            </a>
+
+            <a id="portfolio" href="#" target="_blank">
+                💼 Portfolio
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Popup -->
+
+<div id="popup">
+    <div id="popupContent">
+        <span id="closePopup">&times;</span>
+        <h2 id="popupTitle"></h2>
+        <div id="popupBody"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
